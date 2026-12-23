@@ -1,0 +1,15 @@
+[package]
+name = "neon-rt"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.87"
+publish = false
+
+[dependencies]
+wgpu = { version = "30.0.2", default-features = false, features = ["std", "vulkan", "wgsl"] }
+pollster = "1.0.3"
+bytemuck = "1.25"
+png = "0.18"
+
+[profile.release]
+opt-level = 3
